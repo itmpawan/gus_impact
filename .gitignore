@@ -1,0 +1,86 @@
+# WordPress Core (ignore all, except wp-content)
+wp-admin/
+wp-includes/
+index.php
+license.txt
+readme.html
+wp-*.php
+
+# Ignore everything in the root except wp-content
+!wp-content/
+
+# ------------------------------
+# wp-content specific ignores
+# ------------------------------
+
+# Ignore everything inside wp-content except:
+#   - themes
+#   - plugins
+#   - mu-plugins
+#   - uploads
+wp-content/*
+!wp-content/themes/
+!wp-content/plugins/
+!wp-content/mu-plugins/
+!wp-content/uploads/
+
+# Ignore cache and temp files
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+wp-content/uploads/cache/
+wp-content/uploads/backups-*/
+
+# If you use Elementor, WP Rocket, etc.
+wp-content/uploads/elementor/css/
+wp-content/uploads/elementor/js/
+wp-content/uploads/wc-logs/
+
+# ------------------------------
+# Common development files
+# ------------------------------
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# IDE and editor folders
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and database dumps
+*.log
+*.sql
+*.sql.gz
+
+# Node / Composer
+node_modules/
+vendor/
+npm-debug.log
+yarn-error.log
+package-lock.json
+composer.lock
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# SFTP or deployment configs
+*.sftpConfig
+*.ftpconfig
+*.json
+
+# ------------------------------
+# Optional: Keep only your theme/plugin
+# ------------------------------
+
+# If you only maintain your own theme or plugin, you can ignore others:
+# wp-content/themes/*
+# !wp-content/themes/mytheme/
+# wp-content/plugins/*
+# !wp-content/plugins/myplugin/
